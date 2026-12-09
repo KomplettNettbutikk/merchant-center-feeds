@@ -12,12 +12,28 @@ Public product feeds fetched by Google Merchant Center and ChatGPT Business
 
 OpenAI-format feed of apps from [komplettnettbutikk.no](https://www.komplettnettbutikk.no/).
 
-- [`komplettnettbutikk/chatgpt-feed.jsonl`](komplettnettbutikk/chatgpt-feed.jsonl) — preferred for ChatGPT
-- [`komplettnettbutikk/chatgpt-feed.csv`](komplettnettbutikk/chatgpt-feed.csv) — same catalog as CSV
-- Raw JSONL: https://raw.githubusercontent.com/KomplettNettbutikk/merchant-center-feeds/main/komplettnettbutikk/chatgpt-feed.jsonl
-- Raw CSV: https://raw.githubusercontent.com/KomplettNettbutikk/merchant-center-feeds/main/komplettnettbutikk/chatgpt-feed.csv
+ChatGPT hosted URL accepts **gzip JSONL** (or CSV). Prefer the `.jsonl.gz`
+link below.
 
-In ChatGPT Business → Add products → hosted URL, paste the JSONL or CSV raw URL.
+| File | Use |
+|------|-----|
+| [`komplettnettbutikk/chatgpt-feed.jsonl.gz`](komplettnettbutikk/chatgpt-feed.jsonl.gz) | **Use this in ChatGPT** (gzip JSONL) |
+| [`komplettnettbutikk/chatgpt-feed.csv`](komplettnettbutikk/chatgpt-feed.csv) | Uncompressed CSV also accepted |
+| [`komplettnettbutikk/chatgpt-feed.csv.gz`](komplettnettbutikk/chatgpt-feed.csv.gz) | Gzip CSV |
+| [`komplettnettbutikk/chatgpt-feed.jsonl`](komplettnettbutikk/chatgpt-feed.jsonl) | Uncompressed JSONL — ChatGPT may reject this |
+
+Raw URLs:
+
+```text
+https://raw.githubusercontent.com/KomplettNettbutikk/merchant-center-feeds/main/komplettnettbutikk/chatgpt-feed.jsonl.gz
+```
+
+```text
+https://raw.githubusercontent.com/KomplettNettbutikk/merchant-center-feeds/main/komplettnettbutikk/chatgpt-feed.csv
+```
+
+In ChatGPT Business → Add products → hosted URL, paste the **full** raw URL
+(not truncated).
 
 ## Coda
 
