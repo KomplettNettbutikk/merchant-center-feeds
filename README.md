@@ -10,7 +10,13 @@ Public product feeds fetched by Google Merchant Center and ChatGPT Business
 
 ## KomplettNettbutikk (ChatGPT Business)
 
-OpenAI-format feed of apps from [komplettnettbutikk.no](https://www.komplettnettbutikk.no/).
+OpenAI-format feed of the web shop packages and paid apps from
+[komplettnettbutikk.no](https://www.komplettnettbutikk.no/).
+
+The shop packages are Basis, Aktiv, Premium and Pluss. Their price in the feed
+is the monthly price when the customer pays for 6 months. The monthly price
+without that commitment is written in the description. Paid apps keep the
+startup price in `price`, and the monthly fee in the description.
 
 ChatGPT hosted URL accepts **gzip JSONL** (or CSV). Prefer the `.jsonl.gz`
 link below.
